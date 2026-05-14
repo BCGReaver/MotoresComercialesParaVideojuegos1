@@ -1,2 +1,3 @@
-2026/05/12-09:08:18.864 6580 Creating DB C:\Universidad\MotoresComercialesParaVideojuegos1\MotoresComerciales\Saved\webcache_6613\Default\shared_proto_db\metadata since it was missing.
-2026/05/12-09:08:18.885 6580 Reusing MANIFEST C:\Universidad\MotoresComercialesParaVideojuegos1\MotoresComerciales\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/05/14-08:05:10.639 7adc Reusing MANIFEST C:\Universidad\MotoresComercialesParaVideojuegos1\MotoresComerciales\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/05/14-08:05:10.640 7adc Recovering log #3
+2026/05/14-08:05:10.640 7adc Reusing old log C:\Universidad\MotoresComercialesParaVideojuegos1\MotoresComerciales\Saved\webcache_6613\Default\shared_proto_db\metadata/000003.log 

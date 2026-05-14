@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Universidad/MotoresComercialesParaVideojuegos1/MotoresComerciales/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/KM/RLCA280943OG41SKIIRSBN.uasset",
+				"C:/Universidad/MotoresComercialesParaVideojuegos1/MotoresComerciales/Content/Megaplant_Library/Tree_Silver_Birch/Materials/MI_Silver_Birch_01_Bark_Blend.uasset",
+				"C:/Universidad/MotoresComercialesParaVideojuegos1/MotoresComerciales/Content/Megaplant_Library/Tree_Silver_Birch/Tree_Silver_Birch_01/SK_Silver_Birch_01_C.uasset",
+				"C:/Universidad/MotoresComercialesParaVideojuegos1/MotoresComerciales/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/YV/YUC9EV0WM2F89RUMXO2GFJ.uasset",
+				"C:/Universidad/MotoresComercialesParaVideojuegos1/MotoresComerciales/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/AM/9YGDW7FMEY1CZD31VUYO11.uasset"
+			]
+		}
+	]
+}

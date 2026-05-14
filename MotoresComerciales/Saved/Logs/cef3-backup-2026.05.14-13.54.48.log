@@ -1,0 +1,8 @@
+[27992:14164:0514/074411.713:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[27992:25484:0514/074412.217:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[27992:14164:0514/074412.385:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[23812:5108:0514/074424.102:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 5
+[27992:14164:0514/074424.692:ERROR:device_event_log_impl.cc(196)] [07:44:24.036] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[17460:25300:0514/074424.715:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-33CB28F0BB81F596B06B14E441A61DF2 will be ignored
+[28300:23344:0514/074909.400:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 8-5F565A53C36196E7531A2F1828722BA7 will be ignored
+[27992:14164:0514/075448.271:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
